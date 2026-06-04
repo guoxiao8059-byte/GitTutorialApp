@@ -63,7 +63,7 @@ class GitTutorialApp(QMainWindow):
 
         self.key_name_input = QLineEdit()
         self.key_name_input.setPlaceholderText("密钥名称，例如 id_xxxx")
-        self.key_name_input.setText("id_guoxiao8059")
+        self.key_name_input.setText("id_xxxx")
 
         row = QHBoxLayout()
         self.gen_key_btn = QPushButton("生成 SSH 密钥")
@@ -95,8 +95,8 @@ class GitTutorialApp(QMainWindow):
         self.git_name_input.setText("郭萧")
 
         self.git_email_input = QLineEdit()
-        self.git_email_input.setPlaceholderText("Git 邮箱，例如 guoxiao.8059@gmail.com")
-        self.git_email_input.setText("guoxiao.8059@gmail.com")
+        self.git_email_input.setPlaceholderText("Git 邮箱，例如 xxxx@gmail.com")
+        self.git_email_input.setText("xxxx@gmail.com")
 
         row = QHBoxLayout()
         self.git_config_btn = QPushButton("设置全局 Git 用户信息")
@@ -119,7 +119,7 @@ class GitTutorialApp(QMainWindow):
         layout = QVBoxLayout(group)
 
         self.remote_url_input = QLineEdit()
-        self.remote_url_input.setPlaceholderText("远程仓库 SSH 地址，例如 git@github.com:guoxiao8059-byte/RaspberryPi_Console.git")
+        self.remote_url_input.setPlaceholderText("远程仓库 SSH 地址，例如 git@github.com:xxxx/xxxx.git")
 
         row1 = QHBoxLayout()
         self.git_init_btn = QPushButton("初始化 Git 仓库")
